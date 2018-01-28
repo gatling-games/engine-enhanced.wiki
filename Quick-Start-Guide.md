@@ -23,7 +23,7 @@ The Windows SDK can be downloaded using the Visual Studio 2017 installer, either
 
 Clone the engine git project in the normal way.
 
-> git clone git@gitlab.com:gatling-games/engine
+> git clone git@github.com:gatling-games/engine
 
 ## 3 - Building the solution
 
