@@ -34,7 +34,7 @@ The serialization system works automatically for all objects inheriting from ISe
 
 The serialization system will automatically call the serialize() virtual method when data needs to be written to or read from the object.
 
-Pass each variable that should be serialized to the PropertyTable, specifying the property name and the default value. Values that match their are not stored in the table, allowing changes to affect all templates without needing their files to be modified.
+Pass each variable that should be serialized to the PropertyTable, specifying the property name and the default value. Fields that match their default value are not stored in the table, making PropertyTable files smaller and allowing unchanged settings to be globally updated easily.
 
 The same *serialize()* method is used when both reading and writing properties from the component.
 ```cpp
