@@ -35,11 +35,11 @@ Exactly one value is stored per line. A line contains the property name and the 
 
 ```
 {
-IntValue1 = 109123126  
-IntValue2 = -231238  
-StringValue = A long serialized string  
-Gravity = 0 -9.8 0
-Texture = Resources\Textures\wood_planks.tga
+    IntValue1 = 109123126  
+    IntValue2 = -231238  
+    StringValue = A long serialized string  
+    Gravity = 0 -9.8 0
+    Texture = Resources\Textures\wood_planks.tga
 }
 ``` 
 
@@ -47,10 +47,10 @@ All PropertyTable lists begin and end with a { and }. This allows multiple prope
 
 ```
 {
-IntValue1 = 109123126
-ChildPropertyTable {
-ChildValue1 = 17
-ChildValue2 = Text goes here
-}
+    IntValue1 = 109123126
+    ChildPropertyTable {
+        ChildValue1 = 17
+        ChildValue2 = Text goes here
+    }
 }
 ```
