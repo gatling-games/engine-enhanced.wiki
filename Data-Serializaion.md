@@ -45,6 +45,7 @@ Texture = Resources\Textures\wood_planks.tga
 
 All PropertyTable lists begin and end with a { and }. This allows multiple property tables to be nested inside each other:
 
+```
 {
 IntValue1 = 109123126
 ChildPropertyTable {
@@ -52,3 +53,4 @@ ChildValue1 = 17
 ChildValue2 = Text goes here
 }
 }
+```
