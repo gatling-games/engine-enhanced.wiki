@@ -1,31 +1,5 @@
 Gatling contains a data serialization system to persist GameObjects and Components to disk and transfer them across networks.
 
-## How To Use
-The serialization system works automatically for all objects inheriting from ISerializableComponent.
-
-The serialization system will automatically call the serialize() virtual method when data needs to be written to or read from the object.
-
-Pass each variable that should be serialized to the PropertyTable, specifying the property name and the default value. Values that match their are not stored in the table, allowing changes to affect all templates without needing their files to be modified.
-
-The same *serialize()* method is used when both reading and writing properties from the component.
-```cpp
-void serialize(PropertyTable &table)
-{
-    table.serialize("IntValue1", intValue1, 578);
-    table.serialize("IntValue2", intValue2, 578);
-    table.serialize("StringValue", stringValue, "Hello World");
-}
-```
-
-ISerializable objects can be nested inside each other without any issues, as shown below.
-
-```cpp
-void serialize(PropertyTable &table)
-{
-    table.serialize("NameOfField", fieldThatImplementsISerializable);
-}
-```
-
 ## PropertyTable Format
 A PropertyTable stores a list of named properties for a serialized object. 
 
@@ -52,5 +26,31 @@ All PropertyTable lists begin and end with a { and }. This allows multiple prope
         ChildValue1 = 17
         ChildValue2 = Text goes here
     }
+}
+```
+
+## How To Use
+The serialization system works automatically for all objects inheriting from ISerializableComponent.
+
+The serialization system will automatically call the serialize() virtual method when data needs to be written to or read from the object.
+
+Pass each variable that should be serialized to the PropertyTable, specifying the property name and the default value. Values that match their are not stored in the table, allowing changes to affect all templates without needing their files to be modified.
+
+The same *serialize()* method is used when both reading and writing properties from the component.
+```cpp
+void serialize(PropertyTable &table)
+{
+    table.serialize("IntValue1", intValue1, 578);
+    table.serialize("IntValue2", intValue2, 578);
+    table.serialize("StringValue", stringValue, "Hello World");
+}
+```
+
+ISerializable objects can be nested inside each other without any issues, as shown below.
+
+```cpp
+void serialize(PropertyTable &table)
+{
+    table.serialize("NameOfField", fieldThatImplementsISerializable);
 }
 ```
