@@ -15,7 +15,7 @@ This guide shows how to get the engine up and running on a windows pc.
 The following software must be installed prior to compiling the engine: 
 
 - Visual Studio 2017
-- Windows SDK 10.0.15063.0
+- Windows SDK 10.0.16299.0
 
 The Windows SDK can be downloaded using the Visual Studio 2017 installer, either when first installing Visual Studio or by choosing to "Modify" Visual Studio 2017 from the "Add or Remove Programs" page. The project is only tested with version 10.0.15063.0, as this is the version used on the HPG lab computers.
 
