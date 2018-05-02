@@ -16,10 +16,10 @@ View the project site [here](https://github.com/skaslev/gl3w).
 
 >Dear ImGui is a bloat-free graphical user interface library for C++. It outputs optimized vertex buffers that you can render anytime in your 3D-pipeline enabled application. It is fast, portable, renderer agnostic and self-contained (no external dependencies).
 
-View the project site [here](https://github.com/ocornut/imgui)
+View the project site [here](https://github.com/ocornut/imgui).
 
 # OpenVR
 
 >OpenVR is an API and runtime that allows access to VR hardware from multiple vendors without requiring that applications have specific knowledge of the hardware they are targeting. This repository is an SDK that contains the API and samples. The runtime is under SteamVR in Tools on Steam.
 
-View the project site [here](https://github.com/ValveSoftware/openvr)
+View the project site [here](https://github.com/ValveSoftware/openvr).
